@@ -173,7 +173,7 @@ export const siteConfig = {
   legal: {
     companyType: "Sociedad Anónima Cerrada",
     regulation: "Ley N° 18.046 y D.S. N° 702",
-    capital: "$12.000.000 CLP · 12.000 acciones",
+    capital: "$100.000.000 CLP · 10 acciones",
     duration: "Indefinida",
     disclaimer: "LegalIA S.A. es una empresa ficticia creada con fines académicos. Esta demo no presta asesoría jurídica ni procesa datos reales.",
   },
