@@ -442,24 +442,8 @@ footer { background:#041226; color:#fff; padding:65px clamp(24px,6vw,110px) 25px
 .contact-data div { padding:17px 0; border-bottom:1px solid rgba(255,255,255,.14); display:flex; flex-direction:column; gap:5px; }
 .contact-data span { color:var(--gold-light); font-size:8px; text-transform:uppercase; letter-spacing:.15em; }
 .contact-data a,.contact-data strong { font-size:10px; color:rgba(255,255,255,.7); font-weight:500; }
-.whatsapp-link { display:inline-flex; align-items:center; gap:12px; color:var(--gold-light); font-size:11px; }
-.whatsapp-link > span { width:35px; height:35px; border-radius:50%; background:#25d366; color:#fff; display:grid; place-items:center; font-size:8px; font-weight:800; }
-.whatsapp-link > span + * { margin-left:auto; }
 .contact-form-wrap { background:#fff; color:var(--ink); padding:70px clamp(24px,6vw,85px); }
 .contact-form-wrap h3 { font-family:var(--font-serif); font-size:37px; font-weight:500; margin:0 0 30px; }
-.contact-form-wrap form { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
-.contact-form-wrap label { display:flex; flex-direction:column; gap:7px; }
-.contact-form-wrap label > span { font-size:8px; text-transform:uppercase; letter-spacing:.13em; font-weight:750; color:#6b7584; }
-.contact-form-wrap input,.contact-form-wrap select,.contact-form-wrap textarea { width:100%; border:0; border-bottom:1px solid #cfd3d9; border-radius:0; background:transparent; color:#172a45; padding:10px 2px; font:inherit; font-size:11px; outline:none; }
-.contact-form-wrap textarea { border:1px solid #cfd3d9; padding:12px; resize:vertical; }
-.contact-form-wrap input:focus,.contact-form-wrap select:focus,.contact-form-wrap textarea:focus { border-color:var(--gold); }
-.field-full { grid-column:1/-1; }
-.contact-form-wrap form > small { color:#89919c; font-size:8px; line-height:1.5; }
-.form-success { padding:35px; background:var(--paper); border-left:3px solid var(--gold); }
-.form-success > span { width:42px; height:42px; display:grid; place-items:center; border-radius:50%; background:#dbeadd; color:#3f7850; margin-bottom:20px; }
-.form-success strong { font-family:var(--font-serif); font-size:28px; display:block; }
-.form-success p { color:#6c7785; font-size:11px; line-height:1.7; }
-.form-success button { border:0; border-bottom:1px solid var(--gold); background:transparent; padding:8px 0; color:#80622f; font-size:10px; cursor:pointer; }
 
 .footer { background:#041226; color:#fff; padding:65px clamp(24px,6vw,110px) 25px; }
 .footer .brand img { mix-blend-mode:screen; }
@@ -472,10 +456,6 @@ footer { background:#041226; color:#fff; padding:65px clamp(24px,6vw,110px) 25px
 .footer-links a,.footer-links span { color:#8c97a6; font-size:10px; }
 .footer-bottom { display:grid; grid-template-columns:auto minmax(250px,650px); justify-content:space-between; gap:40px; color:#586679; font-size:8px; border-top:1px solid rgba(255,255,255,.09); padding-top:20px; line-height:1.6; }
 
-.floating-whatsapp { position:fixed; right:22px; bottom:22px; z-index:50; display:flex; align-items:center; gap:10px; background:#25d366; color:#fff; padding:8px 14px 8px 8px; border-radius:999px; box-shadow:0 12px 35px rgba(0,0,0,.22); transition:transform .25s ease; }
-.floating-whatsapp:hover { transform:translateY(-4px); }
-.floating-whatsapp span { width:35px; height:35px; border-radius:50%; border:1px solid rgba(255,255,255,.5); display:grid; place-items:center; font-size:8px; font-weight:850; }
-.floating-whatsapp i { font-style:normal; font-size:10px; font-weight:750; }
 .not-found { min-height:100vh; background:var(--navy); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:25px; }
 .not-found > p { color:var(--gold-light); letter-spacing:.2em; margin-top:45px; }
 .not-found h1 { font-family:var(--font-serif); font-size:55px; font-weight:500; margin:0 0 30px; }
@@ -511,14 +491,32 @@ footer { background:#041226; color:#fff; padding:65px clamp(24px,6vw,110px) 25px
   .faq-list summary { grid-template-columns:38px 1fr auto; }
   .faq-list details > p { margin-left:53px; }
   .contact-copy,.contact-form-wrap { padding:65px 20px; }
-  .contact-form-wrap form,.contact-data { grid-template-columns:1fr; }
+  .contact-data { grid-template-columns:1fr; }
   .footer-top { grid-template-columns:1fr; gap:25px; }
   .footer-bottom { grid-template-columns:1fr; gap:8px; }
-  .floating-whatsapp i { display:none; }
-  .floating-whatsapp { padding-right:8px; }
 }
 
 @media (prefers-reduced-motion:reduce) {
   html { scroll-behavior:auto; }
   *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+}
+
+/* Academic presentation: informative actions only */
+.header-project-label { color:var(--gold-light); border:1px solid rgba(214,185,123,.45); border-radius:999px; padding:8px 13px; font-size:9px; letter-spacing:.12em; text-transform:uppercase; white-space:nowrap; }
+.project-facts { display:grid; grid-template-columns:1fr 1fr; gap:0 30px; border-top:1px solid rgba(255,255,255,.14); margin-top:38px; }
+.project-facts div { padding:18px 0; border-bottom:1px solid rgba(255,255,255,.14); display:flex; flex-direction:column; gap:6px; }
+.project-facts span { color:var(--gold-light); font-size:8px; text-transform:uppercase; letter-spacing:.15em; }
+.project-facts strong { color:rgba(255,255,255,.72); font-size:11px; font-weight:500; }
+.project-scope > p:not(.card-label) { color:#697484; font-size:12px; line-height:1.75; margin:0 0 28px; max-width:640px; }
+.project-scope ul { list-style:none; margin:0 0 30px; padding:0; }
+.project-scope li { display:grid; grid-template-columns:44px 1fr; gap:16px; padding:17px 0; border-top:1px solid var(--line); }
+.project-scope li > span { color:#9b763b; font-size:9px; padding-top:3px; }
+.project-scope li strong { font-family:var(--font-serif); font-size:19px; font-weight:500; }
+.project-scope li p { color:#727c89; font-size:10px; line-height:1.6; margin:5px 0 0; }
+.footer-project-label { justify-self:end; color:var(--gold-light); border:1px solid rgba(214,185,123,.3); padding:10px 14px; font-size:8px; letter-spacing:.12em; text-transform:uppercase; }
+
+@media (max-width:760px) {
+  .header-project-label { display:none; }
+  .project-facts { grid-template-columns:1fr; }
+  .footer-project-label { justify-self:start; }
 }

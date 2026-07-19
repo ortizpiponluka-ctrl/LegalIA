@@ -32,7 +32,7 @@ export function Services() {
             <strong>{service.shortDescription}</strong>
             <p>{service.description}</p>
             <ul>{service.features.map((feature) => <li key={feature}>{feature}</li>)}</ul>
-            <a href="#contacto">Quiero conocerlo <Arrow /></a>
+            <a href="#proceso">Ver cómo funciona <Arrow /></a>
           </article>
         ))}
       </div>

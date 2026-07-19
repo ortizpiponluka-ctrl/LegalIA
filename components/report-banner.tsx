@@ -5,7 +5,7 @@ import { Arrow } from "@/components/arrow";
 export function ReportBanner() {
   const copy = siteConfig.sections.report;
   return (
-    <section className="report-banner section-shell" aria-label="Informe académico">
+    <section className="report-banner section-shell" id="informe" aria-label="Informe académico">
       <div className="report-cover">
         <Image src={siteConfig.logo} width={140} height={140} alt="" />
         <div><span>INFORME ESCRITO</span><strong>Derecho<br />Societario</strong><small>Universidad de Aconcagua · 2026</small></div>

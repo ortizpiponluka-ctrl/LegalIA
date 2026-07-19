@@ -10,7 +10,6 @@ import { ReportBanner } from "@/components/report-banner";
 import { Faq } from "@/components/faq";
 import { Contact } from "@/components/contact";
 import { Footer } from "@/components/footer";
-import { WhatsAppButton } from "@/components/whatsapp-button";
 
 export default function HomePage() {
   return (
@@ -27,7 +26,6 @@ export default function HomePage() {
       <Faq />
       <Contact />
       <Footer />
-      <WhatsAppButton />
     </main>
   );
 }

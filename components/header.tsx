@@ -2,15 +2,12 @@
 
 import { useState } from "react";
 import { siteConfig } from "@/site.config";
-import { createWhatsAppUrl } from "@/lib/links";
 import { useScrollState } from "@/hooks/use-scroll-state";
 import { Brand } from "@/components/brand";
-import { Arrow } from "@/components/arrow";
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const isScrolled = useScrollState();
-  const whatsappUrl = createWhatsAppUrl(siteConfig.contact.whatsapp, siteConfig.contact.whatsappMessage);
 
   return (
     <header className={`site-header ${isScrolled ? "site-header--scrolled" : ""}`}>
@@ -30,9 +27,7 @@ export function Header() {
           <a key={item.href} href={item.href} onClick={() => setMenuOpen(false)}>{item.label}</a>
         ))}
       </nav>
-      <a className="header-cta" href={whatsappUrl} target="_blank" rel="noreferrer">
-        Solicitar demo <Arrow />
-      </a>
+      <span className="header-project-label">Proyecto académico</span>
     </header>
   );
 }

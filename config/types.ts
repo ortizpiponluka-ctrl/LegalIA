@@ -47,7 +47,6 @@ export type SiteConfig = {
     testimonials: { index: string; eyebrow: string; title: string; description: string };
     faq: { index: string; eyebrow: string; title: string; description: string };
     report: { eyebrow: string; title: string; description: string; button: string };
-    contactForm: { eyebrow: string; title: string; button: string; privacyNote: string; successTitle: string; successText: string };
     footer: { subtitle: string };
   };
   hero: {
@@ -77,14 +76,7 @@ export type SiteConfig = {
     eyebrow: string;
     title: string;
     description: string;
-    whatsapp: string;
-    whatsappMessage: string;
-    instagram: string;
-    email: string;
-    address: string;
-    schedule: string;
   };
-  social: { linkedin: string; instagram: string; youtube: string };
   legal: {
     companyType: string;
     regulation: string;

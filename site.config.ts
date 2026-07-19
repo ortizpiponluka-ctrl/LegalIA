@@ -20,7 +20,7 @@ export const siteConfig = {
     { label: "Servicios", href: "#servicios" },
     { label: "Empresa", href: "#empresa" },
     { label: "Cómo funciona", href: "#proceso" },
-    { label: "Contacto", href: "#contacto" },
+    { label: "Proyecto", href: "#proyecto" },
   ],
   sections: {
     manifesto: {
@@ -60,21 +60,13 @@ export const siteConfig = {
       index: "06 / PREGUNTAS FRECUENTES",
       eyebrow: "Antes de comenzar",
       title: "Respuestas claras para una decisión informada.",
-      description: "Si tu pregunta no aparece aquí, escríbenos y coordinaremos una conversación con el equipo.",
+      description: "Estas respuestas delimitan el funcionamiento y el alcance ficticio de la propuesta.",
     },
     report: {
       eyebrow: "Centro documental",
       title: "La investigación que sostiene el proyecto.",
       description: "Revisa la propuesta de negocio, la estructura de sociedad anónima cerrada y los aspectos tributarios, laborales, sustentables y comerciales de LegalIA.",
       button: "Abrir informe completo",
-    },
-    contactForm: {
-      eyebrow: "Solicita una demostración",
-      title: "Cuéntanos sobre tu equipo.",
-      button: "Enviar solicitud",
-      privacyNote: "Demo académica: este formulario no envía ni almacena información.",
-      successTitle: "Solicitud registrada",
-      successText: "Gracias por tu interés. En una integración real, este mensaje se conectaría a tu CRM o correo corporativo.",
     },
     footer: {
       subtitle: "Innovación jurídica creada en Chile.",
@@ -85,8 +77,8 @@ export const siteConfig = {
     title: "Menos gestión.",
     highlightedTitle: "Más criterio jurídico.",
     description: "LegalIA reúne causas, plazos y documentos en un solo lugar. Automatiza el trabajo operativo para que cada equipo legal se enfoque en las decisiones que importan.",
-    primaryCta: "Solicitar una demo",
-    secondaryCta: "Explorar la plataforma",
+    primaryCta: "Explorar la plataforma",
+    secondaryCta: "Ver informe académico",
     stats: [
       { value: "24/7", label: "Monitoreo de plazos" },
       { value: "1 lugar", label: "Para cada expediente" },
@@ -174,20 +166,9 @@ export const siteConfig = {
     { question: "¿Ofrecen capacitación y soporte?", answer: "Sí. Todos los planes contemplan capacitación inicial y soporte. Los niveles avanzados incorporan acompañamiento dedicado y seguimiento de adopción." },
   ],
   contact: {
-    eyebrow: "Conversemos",
-    title: "Transforma la gestión de tu práctica legal.",
-    description: "Agenda una demostración y descubre cómo LegalIA puede adaptarse a la forma de trabajar de tu equipo.",
-    whatsapp: "56912345678",
-    whatsappMessage: "Hola, quiero solicitar una demo de LegalIA.",
-    instagram: "@legalia.cl",
-    email: "demo@legalia.cl",
-    address: "Santiago, Chile",
-    schedule: "Lunes a viernes · 09:00 a 18:00",
-  },
-  social: {
-    linkedin: "https://www.linkedin.com",
-    instagram: "https://www.instagram.com",
-    youtube: "https://www.youtube.com",
+    eyebrow: "Proyecto académico",
+    title: "Una empresa ficticia, presentada como una experiencia real.",
+    description: "LegalIA S.A. fue creada para explorar de manera interactiva la constitución, operación y propuesta de valor de una empresa tecnológica aplicada al derecho.",
   },
   legal: {
     companyType: "Sociedad Anónima Cerrada",

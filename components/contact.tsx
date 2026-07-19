@@ -1,51 +1,30 @@
-"use client";
-
-import { FormEvent, useState } from "react";
 import { siteConfig } from "@/site.config";
-import { createWhatsAppUrl } from "@/lib/links";
 import { Arrow } from "@/components/arrow";
 
 export function Contact() {
-  const [sent, setSent] = useState(false);
-  const whatsappUrl = createWhatsAppUrl(siteConfig.contact.whatsapp, siteConfig.contact.whatsappMessage);
-  const formCopy = siteConfig.sections.contactForm;
-
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    event.currentTarget.reset();
-    setSent(true);
-  }
-
   return (
-    <section className="contact" id="contacto">
+    <section className="contact project-closing" id="proyecto">
       <div className="contact-copy">
         <p className="kicker">{siteConfig.contact.eyebrow}</p>
         <h2>{siteConfig.contact.title}</h2>
         <p>{siteConfig.contact.description}</p>
-        <div className="contact-data">
-          <div><span>Correo</span><a href={`mailto:${siteConfig.contact.email}`}>{siteConfig.contact.email}</a></div>
-          <div><span>Ubicación</span><strong>{siteConfig.contact.address}</strong></div>
-          <div><span>Horario</span><strong>{siteConfig.contact.schedule}</strong></div>
-          <div><span>Instagram</span><strong>{siteConfig.contact.instagram}</strong></div>
+        <div className="project-facts">
+          <div><span>Naturaleza</span><strong>Empresa ficticia</strong></div>
+          <div><span>Finalidad</span><strong>Evaluación académica</strong></div>
+          <div><span>Cátedra</span><strong>Derecho Societario</strong></div>
+          <div><span>Año</span><strong>2026</strong></div>
         </div>
-        <a className="whatsapp-link" href={whatsappUrl} target="_blank" rel="noreferrer"><span>WA</span>Hablar por WhatsApp<Arrow /></a>
       </div>
-      <div className="contact-form-wrap">
-        <p className="card-label">{formCopy.eyebrow}</p>
-        <h3>{formCopy.title}</h3>
-        {sent ? (
-          <div className="form-success" role="status"><span>✓</span><strong>{formCopy.successTitle}</strong><p>{formCopy.successText}</p><button type="button" onClick={() => setSent(false)}>Enviar otra consulta</button></div>
-        ) : (
-          <form onSubmit={handleSubmit}>
-            <label><span>Nombre</span><input name="name" type="text" autoComplete="name" required placeholder="Tu nombre" /></label>
-            <label><span>Correo corporativo</span><input name="email" type="email" autoComplete="email" required placeholder="nombre@empresa.cl" /></label>
-            <label><span>Organización</span><input name="company" type="text" autoComplete="organization" required placeholder="Nombre de tu estudio o empresa" /></label>
-            <label><span>Tamaño del equipo</span><select name="teamSize" defaultValue="" required><option value="" disabled>Selecciona una opción</option><option>1–5 personas</option><option>6–20 personas</option><option>21–50 personas</option><option>Más de 50 personas</option></select></label>
-            <label className="field-full"><span>¿Qué necesitas mejorar?</span><textarea name="message" rows={4} required placeholder="Cuéntanos brevemente sobre tu operación actual" /></label>
-            <button className="button button--gold field-full" type="submit">{formCopy.button} <Arrow /></button>
-            <small className="field-full">{formCopy.privacyNote}</small>
-          </form>
-        )}
+      <div className="contact-form-wrap project-scope">
+        <p className="card-label">Alcance de la demostración</p>
+        <h3>Una propuesta diseñada para explicar, explorar y presentar.</h3>
+        <p>Este sitio simula la presencia digital de LegalIA S.A. y permite recorrer de forma interactiva su idea de negocio, estructura societaria y propuesta tecnológica.</p>
+        <ul>
+          <li><span>01</span><div><strong>Sin servicios reales</strong><p>No recibe solicitudes, contrataciones ni información de potenciales clientes.</p></div></li>
+          <li><span>02</span><div><strong>Contenido demostrativo</strong><p>Los productos, testimonios, datos y funcionalidades forman parte de una simulación académica.</p></div></li>
+          <li><span>03</span><div><strong>Documento de respaldo</strong><p>El informe escrito reúne la fundamentación jurídica y empresarial del proyecto.</p></div></li>
+        </ul>
+        <a className="button button--dark" href="/informe-legalia.pdf" target="_blank" rel="noreferrer">Revisar informe académico <Arrow /></a>
       </div>
     </section>
   );

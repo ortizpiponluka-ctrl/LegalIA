@@ -1,4 +1,4 @@
-# LegalIA S.A. — Demo web premium
+# LegalIA S.A. — Proyecto académico interactivo
 
 Sitio corporativo completo para una empresa LegalTech ficticia. Está construido con Next.js App Router, React, TypeScript estricto y Tailwind CSS. La estructura está preparada para desplegarse en Vercel y crecer posteriormente hacia un ecommerce o una aplicación con autenticación y datos persistentes.
 
@@ -38,8 +38,8 @@ Desde allí puedes cambiar:
 - misión, visión y valores;
 - proceso de implementación;
 - testimonios y preguntas frecuentes;
-- WhatsApp, Instagram, correo, dirección y horarios;
-- enlaces sociales e información societaria.
+- contenido del cierre académico;
+- información societaria y aviso legal.
 
 Los componentes leen directamente esa configuración. Para transformar la demo en otra empresa no es necesario modificar la estructura visual.
 
@@ -71,14 +71,12 @@ demo-LegalIA/
 6. Testimonios interactivos.
 7. Centro documental con informe académico descargable.
 8. Preguntas frecuentes.
-9. Formulario de contacto demostrativo.
-10. Footer y botón flotante de WhatsApp.
+9. Cierre académico con el alcance de la propuesta.
+10. Footer institucional sin canales comerciales.
 
-## Formulario y enlaces
+## Alcance académico
 
-El formulario funciona como demostración visual y no transmite ni almacena datos. Para producción puede conectarse a un proveedor de correo, un CRM, una Server Action o una ruta API.
-
-El teléfono, correo y redes incluidos son datos ficticios. Reemplázalos en `site.config.ts` antes de publicar una versión comercial.
+El sitio no incluye formularios, mensajería ni llamados a contratar. Sus botones permiten recorrer el contenido o consultar el informe académico, sin transmitir ni almacenar datos.
 
 ## Despliegue en Vercel
 
